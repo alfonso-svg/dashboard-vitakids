@@ -26,7 +26,8 @@ import { TablaNegocio } from "@/components/dashboard/TablaNegocio"
 import { Reposicion } from "@/components/dashboard/Reposicion"
 import { CarritosComprasChart } from "@/components/charts/CarritosComprasChart"
 import { ConversionWebChart } from "@/components/charts/ConversionWebChart"
-import { adsOctubreVK } from "@/lib/data/adsOctubreVitaKids"
+import { adsNoviembreVK } from "@/lib/data/adsNoviembreVitaKids"
+import { BlackFriday } from "@/components/dashboard/BlackFriday"
 import type { DailyInsight } from "@/lib/meta/types"
 
 // ── Formatters ───────────────────────────────────────────────────────────────
@@ -513,6 +514,9 @@ export default function DashboardPage() {
           </div>
         )}
 
+        {/* Black Friday */}
+        <BlackFriday />
+
         {/* Diagnóstico del embudo */}
         <Card className="border-0 shadow-sm">
           <CardHeader className="pb-1 pt-4 px-5">
@@ -618,12 +622,12 @@ export default function DashboardPage() {
           </CardContent>
         </Card>
 
-        {/* Mejores ads de octubre */}
+        {/* Mejores ads de noviembre */}
         <div>
           <p className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground mb-3">
-            Mejores ads · Octubre 2026
+            Mejores ads · Noviembre 2026
           </p>
-          <TopAds ads={adsOctubreVK} />
+          <TopAds ads={adsNoviembreVK} />
         </div>
 
         {/* Histórico mensual */}
