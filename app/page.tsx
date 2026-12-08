@@ -24,6 +24,7 @@ import { CarritosComprasChart } from "@/components/charts/CarritosComprasChart"
 import { ConversionWebChart } from "@/components/charts/ConversionWebChart"
 import { adsNoviembreVK } from "@/lib/data/adsNoviembreVitaKids"
 import { BlackFriday } from "@/components/dashboard/BlackFriday"
+import { ColeccionVsBf } from "@/components/dashboard/ColeccionVsBf"
 import type { DailyInsight } from "@/lib/meta/types"
 
 // ── Formatters ───────────────────────────────────────────────────────────────
@@ -502,6 +503,9 @@ export default function DashboardPage() {
             </Card>
           </div>
         )}
+
+        {/* Nueva colección vs Black Friday */}
+        <ColeccionVsBf />
 
         {/* Black Friday */}
         <BlackFriday />
